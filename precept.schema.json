@@ -31,7 +31,12 @@
           }
         },
         "LogPayloads": {
-          "description": "Attach full request and response bodies to the test log.",
+          "description": "Attach full request and response bodies to the test log, under each request's line. Has no effect while LogRequests is off.",
+          "type": "boolean",
+          "default": true
+        },
+        "LogRequests": {
+          "description": "Write a line to the test log for every request: its method, address, status and duration. Off, nothing about a request is logged, its bodies included.",
           "type": "boolean",
           "default": true
         },

@@ -423,9 +423,14 @@ takes.</p>
 <td>Request timeout.</td>
 </tr>
 <tr>
+<td><code>PRECEPT_API__LOGREQUESTS</code></td>
+<td><code>true</code></td>
+<td>Log a line for every request: method, address, status and duration. <code>false</code> logs nothing about requests, bodies included.</td>
+</tr>
+<tr>
 <td><code>PRECEPT_API__LOGPAYLOADS</code></td>
 <td><code>true</code></td>
-<td>Attach full request and response bodies to the test log.</td>
+<td>Also log the request and response bodies under that line.</td>
 </tr>
 <tr>
 <td><code>PRECEPT_API__DEFAULTHEADERS__&lt;NAME&gt;</code></td>

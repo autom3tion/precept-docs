@@ -191,8 +191,13 @@ skips them, so the annotations below can stay in anything you copy.</p>
     <span class="tok-comment">// Headers sent with every request.</span>
     <span class="tok-key">&quot;DefaultHeaders&quot;</span>: {},
 
-    <span class="tok-comment">// Attach full request and response bodies to the test log.</span>
+    <span class="tok-comment">// Attach full request and response bodies to the test log, under each request&#39;s line. Has no</span>
+    <span class="tok-comment">// effect while LogRequests is off.</span>
     <span class="tok-key">&quot;LogPayloads&quot;</span>: <span class="tok-keyword">true</span>,
+
+    <span class="tok-comment">// Write a line to the test log for every request: its method, address, status and duration.</span>
+    <span class="tok-comment">// Off, nothing about a request is logged, its bodies included.</span>
+    <span class="tok-key">&quot;LogRequests&quot;</span>: <span class="tok-keyword">true</span>,
 
     <span class="tok-comment">// Request timeout in milliseconds.</span>
     <span class="tok-key">&quot;TimeoutMilliseconds&quot;</span>: <span class="tok-number">30000</span>,
